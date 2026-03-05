@@ -1,0 +1,227 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.container {
+    max-width: 420px;
+    width: 100%;
+}
+
+.datepicker-card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    
+}
+
+/* ========== HEADER ========== */
+.datepicker-header {
+    background-color: #006eff;
+    color: white;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 20px 20px 0 0;
+}
+
+.current-month {
+    font-size: 1.5rem;
+    font-weight: 600;
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}
+
+.nav-button {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.nav-button span {
+    display: block;
+    line-height: 1;
+}
+
+.nav-button:hover {
+    background: rgba(255, 255, 255, 0.3);
+    scale: scale(1.1);
+}
+
+/* ========== CALENDAR ========== */
+.calendar {
+    padding: 1.5rem;
+}
+
+.calendar-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.day-name {
+    text-align: center;
+    font-weight: 700;
+    color: #1f2937;
+    font-size: 0.85rem;
+    padding: 0.5rem 0;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+}
+
+/* ========== DAY BUTTONS ========== */
+.calendar-day {
+    aspect-ratio: 1;
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #1f2937;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.calendar-day:hover:not(:disabled) {
+    background-color: #e5e7eb;
+    transform: scale(1.15);
+}
+
+.calendar-day.disabled {
+    color: #d1d5db;
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.calendar-day.today {
+    background-color: #dbeafe;
+    color: #006eff;
+    font-weight: 700;
+    box-shadow: 0 0 0 2px #3b82f6;
+}
+
+.calendar-day.selected {
+    background-color: #006eff;
+    color: white;
+    font-weight: 700;
+}
+
+/* Weekend (Sunday = 1st, 8th, 15th... & Saturday = 7th, 14th, 21st...) */
+.calendar-day:nth-child(7n+1),
+.calendar-day:nth-child(7n) {
+    color: #dc2626;
+}
+
+.calendar-day.selected:nth-child(7n+1),
+.calendar-day.selected:nth-child(7n),
+.calendar-day.today:nth-child(7n+1),
+.calendar-day.today:nth-child(7n) {
+    color: white;
+}
+
+.calendar-day.today:nth-child(7n+1),
+.calendar-day.today:nth-child(7n) {
+    color: #1e40af;
+}
+
+/* ========== FOOTER ========== */
+.datepicker-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    gap: 0.75rem;
+    justify-content: flex-end;
+}
+
+.footer-button {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.footer-button.cancel {
+    background-color: #f3f4f6;
+    color: #6b7280;
+}
+
+.footer-button.cancel:hover {
+    background-color: #e5e7eb;
+}
+
+.footer-button.today-button {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.footer-button.confirm {
+    background-color: #006eff;
+    color: white;
+}
+
+/* ========== SELECTED DATE ========== */
+.selected-date-display {
+    background-color: #f9fafb;
+    padding: 1.5rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.selected-date-display .label {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.selected-date-display .selected-date {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 480px) {
+    .container {
+        max-width: 100%;
+    }
+    
+    .calendar {
+        padding: 1rem;
+    }
+    
+    .calendar-grid,
+    .calendar-header {
+        gap: 0.3rem;
+    }
+}

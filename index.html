@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DatePicker UI</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+   <body>
+        <div class="container">
+            <!-- DatePicker Card-->
+             <div class="datepicker-card">
+
+                <!-- Header Month & Year Navigation -->
+                <div class="datepicker-header">
+                    <button class="nav-button" aria-label="Previous Month">
+                        <span>‹</span>
+                    </button>
+                
+                    <h2 class="Current Month">January 2025</h2>
+                    <button class="nav-button" aria-label="Next Month">
+                        <span>›</span>
+                    </button>
+                </div>
+             </div>
+
+             <!-- Calendar -->
+              <div class="calendar-header">
+                <!-- Day Names Header -->
+                 <div class="day-name">Sun</div>
+                 <div class="day-name">Mon</div>
+                 <div class="day-name">Tue</div>
+                 <div class="day-name">Wed</div>
+                 <div class="day-name">Thu</div>
+                 <div class="day-name">Fri</div>
+                 <div class="day-name">Sat</div>
+              </div>
+
+              <!-- Calendar Grid - January 2025 -->
+               <div class="calendar-grid">
+                <!-- Week 1 - Previous month days (disabled) -->
+                 <button class="calendar-day disabled" disabled>29</button>
+                 <button class="calendar-day disabled" disabled>30</button>
+                 <button class="calendar-day disabled" disabled>31</button>
+               
+
+               <!-- Januari starts on Wednesday -->
+                <button class="calendar-day">1</button>
+                <button class="calendar-day">2</button>
+                <button class="calendar-day">3</button>
+                <button class="calendar-day">4</button>
+
+                <!-- Week 2 -->
+                 <button class="calendar-day">5</button>
+                 <button class="calendar-day">6</button>
+                 <button class="calendar-day">7</button>
+                 <button class="calendar-day">8</button>
+                 <button class="calendar-day">9</button>
+                 <button class="calendar-day">10</button>
+                 <button class="calendar-day">11</button>
+
+                 <!-- Week 3 -->
+                  <button class="calendar-day">12</button>
+                  <button class="calendar-day">13</button>
+                  <button class="calendar-day">14</button>
+                  <button class="calendar-day">15</button>
+                  <button class="calendar-day">16</button>
+                  <button class="calendar-day">17</button>
+                  <button class="calendar-day">18</button>
+
+                  <!-- Week 4 -->
+                   <button class="calendar-day">19</button>
+                   <button class="calendar-day">20</button>
+                   <button class="calendar-day">21</button>
+                   <button class="calendar-day">22</button>
+                   <button class="calendar-day">23</button>
+                   <button class="calendar-day">24</button>
+                   <button class="calendar-day">25</button>
+
+                   <!-- Week 5 -->
+                    <button class="calendar-day">26</button>
+                    <button class="calendar-day">27</button>
+                    <button class="calendar-day">28</button>
+                    <button class="calendar-day">29</button>
+                    <button class="calendar-day today">30</button>
+                    <button class="calendar-day selected">31</button>
+                    </div>
+
+                    <!-- Next Month -->
+                     <button class="calendar-day disabled" disabled>1</button>
+           
+                    <!-- Footer: Actions -->
+                    <div class="datepicker-footer">
+                        <button class="footer-button cancel">Cancel</button>
+                        <button class="footer-button today">Today</button>
+                        <button class="footer-button confirm">Confirm</button>
+                    </div>
+
+                    <!-- Selected Display -->
+                    <div class="selected-date-display">
+                        <p class="label">Selected Date</p>
+                        <p class="selected-date">Friday, January 31,2025</p>
+                    </div>
+        </div>
+    </body>
+</html>
